@@ -1,0 +1,6 @@
+{
+  "name": "SchemaCraft",
+  "description": "Interactive Data Warehouse and Power BI teaching tool from BigQuery to PostgreSQL, featuring hands-on SQL, star schema modeling, and DAX exercises from beginner to advanced.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
